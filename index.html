@@ -1,23 +1,26 @@
 <!doctype html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <title>project9 packages</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>package repository | project9 packages</title>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-    <h1>project9 packages</h1>
-    <p>official binary package repository</p>
-    <hr>
-    <h2>architecture</h2>
-    <p>i386</p>
-    <h2>channels</h2>
-    <ul>
-        <li>current - development packages</li>
-        <li>stable - qualified packages</li>
-    </ul>
-    <h2>status</h2>
-    <p>under development</p>
-    <hr>
-    <a href="https://github.com/ja1ldy/project9">source code</a>
+<header><strong>project9 packages</strong></header>
+<nav><a href="index.html">home</a> | <a href="current/index.html">current</a> | <a href="stable/index.html">stable</a> | <a href="https://github.com/ja1ldy/project9">source</a></nav>
+<h1>package repository</h1>
+<p>official binary package repository for the project9 operating system.</p>
+<p>packages use the i386 architecture and signed repository indexes. the website is a catalog, not a source of signing trust.</p>
+<h2>browse repositories</h2>
+<ul>
+<li><a href="current/index.html">current/</a> &mdash; 2 packages, generation 2</li>
+<li><a href="stable/index.html">stable/</a> &mdash; not published</li>
+</ul>
+<h2>using packages</h2>
+<p>on project9, install a package by name with <code>pkg_add name</code>. use <code>pkg_info</code> to list installed packages. the current channel is used by the current client.</p>
+<p class="notice">always verify repository signatures and package hashes through project9. the catalog records the signed index expiry; an old page does not extend its validity.</p>
+<p><a href="https://github.com/ja1ldy/project9-packages">repository on github</a></p>
+<footer class="small">static package catalog &middot; use pkg_add to authenticate packages</footer>
 </body>
 </html>

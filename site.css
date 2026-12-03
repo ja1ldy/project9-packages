@@ -1,0 +1,15 @@
+html { background: #fafafa; color: #202020; }
+body { font: 100% sans-serif; line-height: 1.5; margin: 0 auto; padding: 0.7em 1em; max-width: 52em; word-wrap: break-word; }
+a { color: #174c82; }
+a:visited { color: #624b75; }
+header, footer, nav { display: block; margin: 0.8em 0; }
+header, footer { border-bottom: 1px solid #ccc; padding: 0.4em 0; }
+footer { border-bottom: 0; border-top: 1px solid #ccc; }
+h1 { font-size: 1.6em; margin: 0.6em 0; }
+h2 { font-size: 1.2em; margin-top: 1.3em; }
+li { margin: 0.45em 0; }
+dt { font-weight: bold; margin-top: 0.6em; }
+dd { margin-left: 1em; }
+code { font-family: monospace; word-wrap: break-word; }
+.notice { border-left: 3px solid #777; padding-left: 0.7em; }
+.small { font-size: 0.9em; color: #444; }
