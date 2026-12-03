@@ -1,2 +1,3 @@
 hello	1.0	small shell program for testing package installation and removal	https://github.com/ja1ldy/project9
 windowmaker	0.96.0	optional window manager with dock, workspaces, themes and WPrefs	https://github.com/ja1ldy/project9/tree/550dae0
+xapplications	1.0	collection of 19 X11 clients including xterm, xcalc, xclock, xeyes, xmem and display utilities	https://github.com/ja1ldy/project9/tree/ce67e37d01d92ff47e39e9fcecf3fdb2517e51b6
